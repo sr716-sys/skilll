@@ -36,7 +36,7 @@ Check FFmpeg is installed with `ffmpeg -version` and `ffprobe -version`.
 git clone https://github.com/sr716-sys/skilll.git
 cd skilll
 python -m venv .venv
-# Windows: .venv\\Scripts\\activate
+# Windows: .venv\Scripts\activate
 source .venv/bin/activate
 pip install -e .
 ```
@@ -54,8 +54,7 @@ clippilot organize /path/to/footage --output /path/to/MyFilm --dry-run
 clippilot analyze /path/to/footage --output /path/to/MyFilm/reports
 
 # Tune scene sensitivity and silence detection
-clippilot analyze /path/to/footage --output ./reports \\
-  --scene-threshold 0.35 --silence-noise -35dB --silence-duration 0.5
+clippilot analyze /path/to/footage --output ./reports --scene-threshold 0.35 --silence-noise -35dB --silence-duration 0.5
 ```
 
 The organizer copies into `MyFilm/media/video`, `MyFilm/media/audio`, and `MyFilm/media/images`, preserving subfolders. It skips files that already exist at their destination and records them as `skipped_existing` in `manifest.csv`. A dry run prints the plan and does not create output files.
