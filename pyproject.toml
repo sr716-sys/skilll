@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clip-pilot"
+version = "0.1.0"
+description = "Python tools for organizing footage and preparing video edit reports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "ClipPilot contributors" }]
+dependencies = []
+
+[project.scripts]
+clippilot = "clippilot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
